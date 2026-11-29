@@ -128,8 +128,6 @@ export default function SectionRail() {
                 </Link>
               ))}
             </nav>
-
-            <p className="mt-auto pt-8 font-mono text-label-md text-ink-muted">UI/UX Designer — Semarang</p>
           </div>
         </div>
       )}
