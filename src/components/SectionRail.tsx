@@ -59,7 +59,7 @@ export default function SectionRail() {
             href="/"
             className="rounded-pill px-2 py-1 font-display text-base font-semibold tracking-tight text-secondary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
-            AFR / SYS
+            Portofolio
           </Link>
 
           <nav aria-label="Section navigation" className="hidden items-center gap-4 sm:flex sm:gap-7">
@@ -103,7 +103,7 @@ export default function SectionRail() {
             className="absolute inset-x-0 bottom-0 top-[24%] flex flex-col bg-canvas px-6 pb-8 pt-6"
           >
             <div className="flex items-center justify-between border-b border-line pb-5">
-              <span className="font-display text-xl font-semibold tracking-tight text-secondary">AFR / SYS</span>
+              <span className="font-display text-xl font-semibold tracking-tight text-secondary">Portofolio</span>
               <button
                 ref={closeRef}
                 type="button"
