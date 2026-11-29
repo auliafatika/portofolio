@@ -1,6 +1,6 @@
 import { profile } from '../data/portfolio'
 import ButtonLink from './ButtonLink'
-import Media from './Media'
+import Lanyard from './Lanyard'
 
 export default function Hero() {
   return (
@@ -11,12 +11,22 @@ export default function Hero() {
     >
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] lg:items-end lg:gap-16">
-          <div data-enter>
-            <Media
-              asset={profile.photo}
-              className="aspect-[4/5] w-full rounded-card"
-              placeholderLabel="TODO: portrait"
-              eager
+          <div data-enter className="h-[420px] w-full sm:h-[520px]">
+            <Lanyard
+              frontImage="/images/profile/designer-card-front.png"
+              backImage="/images/profile/designer-card-back.png"
+              imageFit="contain"
+              orientation="portrait"
+              finish="matte"
+              metal="graphite"
+              cardColor="#f4f4f0"
+              anchor="center"
+              size={0.74}
+              strapLength={0.18}
+              strapWidth={0.5}
+              breeze={0.35}
+              interactive
+              intro
             />
           </div>
 
