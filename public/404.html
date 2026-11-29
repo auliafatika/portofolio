@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading…</title>
+  </head>
+  <body>
+    <script>
+      try {
+        sessionStorage.setItem('spa-redirect', location.pathname + location.search + location.hash)
+      } catch (_) {
+        /* storage may be unavailable */
+      }
+      location.replace('/')
+    </script>
+  </body>
+</html>

@@ -11,8 +11,7 @@ export default function Documentations() {
       <div className="mx-auto max-w-6xl">
         <div data-reveal className="flex items-baseline justify-between gap-4">
           <div>
-            <p className="font-mono text-label-md text-ink-muted">Records</p>
-            <h2 id="dokumentasi-title" className="mt-2 font-display text-3xl font-medium tracking-tight text-secondary sm:text-4xl">
+            <h2 id="dokumentasi-title" className="font-display text-3xl font-medium tracking-tight text-secondary sm:text-4xl">
               Documentations
             </h2>
           </div>

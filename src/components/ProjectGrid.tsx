@@ -1,10 +1,10 @@
 import { projects } from '../data/portfolio'
+import { Link } from '../router'
+import { ArrowRightIcon } from './icons'
 import ProjectCard from './ProjectCard'
 
 export default function ProjectGrid() {
-  const realProjects = projects.filter((project) => project.featured).length
-  const caseStudies = projects.length - realProjects
-  const summary = `${realProjects} real project${realProjects === 1 ? '' : 's'}, ${caseStudies} case stud${caseStudies === 1 ? 'y' : 'ies'}`
+  const homeProjects = projects.slice(0, 5)
 
   return (
     <section
@@ -17,11 +17,17 @@ export default function ProjectGrid() {
           <h2 id="proyek-title" className="font-display text-3xl font-medium tracking-tight text-secondary sm:text-4xl">
             Selected work
           </h2>
-          <span className="font-mono text-label-md tabular-nums text-ink-muted">{summary}</span>
+          <Link
+            href="/projects"
+            className="group inline-flex items-center gap-2 font-mono text-label-md text-primary transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          >
+            see all selected work
+            <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />
+          </Link>
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {projects.map((project) => (
+          {homeProjects.map((project) => (
             <div data-reveal key={project.slug} className={project.wideCard ? 'min-w-0 sm:col-span-2' : 'min-w-0'}>
               <ProjectCard project={project} />
             </div>

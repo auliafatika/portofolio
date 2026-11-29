@@ -2,22 +2,43 @@ import type { AnchorHTMLAttributes, MouseEvent } from 'react'
 
 export type Route =
   | { name: 'home' }
+  | { name: 'projects' }
   | { name: 'profile' }
   | { name: 'project'; slug: string }
   | { name: 'notFound' }
 
-export function parseRoute(): Route {
-  const path = window.location.pathname.replace(/\/+$/, '') || '/'
-  if (path === '/profile') return { name: 'profile' }
-  const project = path.match(/^\/work\/([^/]+)$/)
+function routeFromPath(path: string): Route {
+  const cleaned = path.replace(/\/+$/, '') || '/'
+  if (cleaned === '/projects') return { name: 'projects' }
+  if (cleaned === '/profile') return { name: 'profile' }
+  const project = cleaned.match(/^\/work\/([^/]+)$/)
   if (project) return { name: 'project', slug: decodeURIComponent(project[1]) }
-  if (path === '/') return { name: 'home' }
+  if (cleaned === '/') return { name: 'home' }
+  return { name: 'notFound' }
+}
+
+export function parseRoute(): Route {
+  const fromPath = routeFromPath(window.location.pathname)
+  if (fromPath.name !== 'notFound') return fromPath
+
+  const hash = window.location.hash
+  if (hash.startsWith('#/')) {
+    const fromHash = routeFromPath(hash.slice(1).split('?')[0])
+    if (fromHash.name !== 'notFound') return fromHash
+  }
+
+  const state = window.history.state as { route?: string } | null
+  if (typeof state?.route === 'string') {
+    const fromState = routeFromPath(state.route)
+    if (fromState.name !== 'notFound') return fromState
+  }
+
   return { name: 'notFound' }
 }
 
 export function navigate(href: string) {
   const url = new URL(href, window.location.origin)
-  history.pushState(null, '', url)
+  history.pushState({ route: url.pathname }, '', url)
   window.dispatchEvent(new PopStateEvent('popstate'))
 
   if (url.hash) {

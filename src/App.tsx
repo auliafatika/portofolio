@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'react'
 import Certifications from './components/Certifications'
-import ContactSection from './components/ContactSection'
 import Documentations from './components/Documentations'
 import Hero from './components/Hero'
 import ProfilePage from './components/ProfilePage'
 import ProfilePanel from './components/ProfilePanel'
 import ProjectGrid from './components/ProjectGrid'
 import ProjectPage from './components/ProjectPage'
+import ProjectsPage from './components/ProjectsPage'
 import SectionRail from './components/SectionRail'
+import SiteFooter from './components/SiteFooter'
 import SkipLink from './components/SkipLink'
 import { projects } from './data/portfolio'
 import { usePageAnimation } from './hooks/usePageAnimation'
@@ -68,13 +69,15 @@ export default function App() {
         </main>
       )}
 
+      {route.name === 'projects' && <ProjectsPage />}
+
       {route.name === 'profile' && <ProfilePage />}
 
       {route.name === 'project' && (project ? <ProjectPage project={project} /> : <NotFound />)}
 
       {route.name === 'notFound' && <NotFound />}
 
-      <ContactSection />
+      <SiteFooter />
       </div>
     </>
   )

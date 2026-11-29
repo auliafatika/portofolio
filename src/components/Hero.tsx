@@ -10,7 +10,7 @@ export default function Hero() {
       className="scroll-mt-20 px-4 pt-10 pb-[60px] sm:px-8 md:px-12 md:pt-16 lg:px-16"
     >
       <div className="mx-auto max-w-6xl">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] lg:items-end lg:gap-16">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] lg:items-center lg:gap-16">
           <div data-enter className="h-[420px] w-full sm:h-[520px]">
             <Lanyard
               frontImage="/images/profile/designer-card-front.png"

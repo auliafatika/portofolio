@@ -484,6 +484,74 @@ Enabled team walkthroughs and usability checks to refine flow clarity and intera
     },
   },
   {
+    slug: 'klik-baja-sales',
+    title: 'Klik Baja Sales',
+    summary: 'A mobile app that helps field sales teams log store visits, track visit status, and follow up with customers.',
+    showcase: {
+      src: '/images/projects/klik%20baja%20sales/showcase.webp',
+      alt: 'Showcase image for the Klik Baja Sales project',
+      width: 1600,
+      height: 900,
+    },
+    categories: ['Mobile', 'Sales'],
+    featured: true,
+    detail: {
+      description: `Klik Baja Sales is a mobile companion app for the field sales team of a building materials supplier.
+ 
+It replaces scattered notes and chat updates with a single place to log store visits, see visit status at a glance, and keep each follow-up attached to the right customer.`,
+      timeline: '2025',
+      role: 'UI/UX Designer',
+      overview: `UI/UX Designer (information architecture, wireframing, high-fidelity UI, and interactive prototyping in Figma).
+ 
+Designed the core field journey: sign-in, a searchable visit list with clear status labels, store detail with tabbed information, a new-visit form, and a summary view the team can scan quickly between appointments.`,
+      tools: ['Figma'],
+      problem: `- Visit records lived in separate notes and messages, so the team had no shared view of which stores had been visited.
+- Statuses were easy to misread, making it hard to tell which follow-ups were still pending.
+- Store details and visit notes were spread across screens, slowing down check-ins while the sales team was on the move.`,
+      researchAndSolution: `- Mapped a typical day of a field sales rep from checking the visit list to recording the outcome of each store visit.
+ 
+- Organized the app around a visit list with color-coded statuses (Menunggu, Selesai, Dibatalkan, Dalam Proses), a searchable store directory, and a store detail page with clear Info Toko, Laporan, and Catatan tabs.
+- Kept the new-visit form short and scannable, with location, visit date, and store photo as the essential inputs.
+- Used a warm yellow action color against a light surface so primary actions stayed obvious in bright outdoor conditions.`,
+      learnings: `- Learned how to design for short, interruption-prone field workflows where every extra tap has a cost.
+- Strengthened skills in turning status-heavy lists into clear, scannable screens that work on a phone screen.`,
+    },
+  },
+  {
+    slug: 'pengusaha-id',
+    title: 'Pengusaha ID',
+    summary: 'A business support platform that connects founders with mentors, programs, and a network of fellow entrepreneurs.',
+    showcase: {
+      src: '/images/projects/pengusaha%20id/showcase.webp',
+      alt: 'Showcase image for the Pengusaha ID project',
+      width: 1600,
+      height: 900,
+    },
+    categories: ['Web', 'Business'],
+    featured: true,
+    detail: {
+      description: `Pengusaha ID is a platform for people growing a business, bringing mentors, advisors, programs, and campus partners into one place.
+ 
+The site helps visitors understand what support is available and find the right program without digging through scattered announcements.`,
+      timeline: '2025',
+      role: 'UI/UX Designer',
+      overview: `UI/UX Designer (information architecture, wireframing, high-fidelity UI, and responsive layouts in Figma).
+ 
+Designed the full landing experience: a clear hero and program spotlight, people directories for Pengurus, Penasihat, and Mentor, a program overview, and a campus partner section, all adapted for desktop and mobile.`,
+      tools: ['Figma'],
+      problem: `- Information about mentors, advisors, and entrepreneur programs was spread across separate posts and social pages.
+- Visitors had no clear path from learning about the initiative to finding a program that fit them.
+- Long directories of people and programs needed a structure that stayed readable on smaller screens.`,
+      researchAndSolution: `- Reviewed how founder-support platforms organize people, programs, and partner credibility, then grouped the content into goal-driven sections.
+ 
+- Built a strong blue-and-yellow visual system with a clear hero statement, program cards, and directory sections with consistent profile cards.
+- Added a campus partner area and a structured program lineup so credibility and next steps were visible early in the page.
+- Designed responsive desktop and mobile layouts with the same card rhythm and typographic hierarchy throughout.`,
+      learnings: `- Learned how to organize large directories of people and programs into sections people can scan without losing context.
+- Strengthened skills in carrying a bold blue-and-yellow identity through a long, content-heavy landing page.`,
+    },
+  },
+  {
     slug: 'air-bersih-untuk-semua',
     title: 'Air Bersih Untuk Semua',
     summary: 'A public information website that makes clean water programs, progress, and updates easy to follow.',
@@ -527,13 +595,13 @@ Designed the full landing experience: an introduction to the initiative, a roadm
       width: 1600,
       height: 900,
     },
-    categories: ['Web', 'Education'],
+    categories: ['Dashboard', 'Education'],
     featured: true,
     detail: {
       description: `Sirata (Sistem Informasi Surat Menyurat) is a web-based platform for managing student correspondence at Politeknik Negeri Semarang.
 
 The system lets students submit different types of letter requests, while administrators can review, decide on, and archive those requests from a single dashboard.`,
-      timeline: '2025',
+      timeline: '2024',
       role: 'UI/UX Designer',
       overview: `UI/UX Designer (information architecture, wireframing, high-fidelity UI, and responsive layouts in Figma).
 
