@@ -324,77 +324,78 @@ Allowed smooth review of how content adapts across screen sizes before finalizin
     },
   },
   {
-    slug: 'novacare',
-    title: 'Novacare',
-    summary: 'A clinic management dashboard that brings scheduling and patient information into one view.',
+    slug: 'daya-pos',
+    title: 'Daya POS',
+    summary: 'An owner-side point-of-sale dashboard that brings revenue, transactions, cashiers, and stock into one daily view.',
     showcase: {
-      src: '/images/projects/novacare/showcase.webp',
-      alt: 'Showcase image for the Novacare project',
-      width: 1792,
-      height: 1008,
+      src: '/images/projects/daya%20pos/showcase.webp',
+      alt: 'Laptop mockup showing the Daya POS owner business overview dashboard',
+      width: 1600,
+      height: 1067,
     },
-    categories: ['Dashboard', 'Health'],
+    categories: ['Dashboard', 'Retail'],
+    featured: true,
     detail: {
-      description: `Novacare is a clinic management platform designed to simplify daily healthcare operations for general practitioner clinics.
+      description: `Daya POS is a point-of-sale system for retail outlets, covering both cashier operations and the tools owners use to run the business.
 
-This project focused on designing a centralized, all-in-one dashboard interface to streamline patient queue monitoring, real-time doctor availability, and billing checkouts for clinic administrators and medical personnel.`,
+This case study focuses on the owner side: a Business Overview dashboard that turns daily sales activity into a clear, scannable picture of how the business is performing across outlets.`,
       timeline: '2026',
       role: 'UI/UX Designer',
-      overview: `UI/UX Designer (information architecture, user flows, design system, low-fidelity wireframes, high-fidelity UI components, and interactive prototyping in Figma).
+      overview: `UI/UX Designer (information architecture, design system, low-fidelity wireframes, high-fidelity owner and cashier screens, states, and handoff in Figma).
 
-End-to-end clinic operations dashboard covering patient check-ins, active and upcoming queues, missed queue handling, doctor consultation tracking, and billing checkouts.`,
+Designed the owner workspace around a single overview screen: outlet and date-range filters, export, KPI cards, a seven-day sales trend with week-over-week comparison, a recent transactions table, and supporting cards for active cashiers, product count, top selling products, and payment methods.`,
       tools: ['Figma'],
-      problem: `- Clinic administrators often juggle separate screens or manual records to track patient arrivals, doctor schedules, and payment checkouts, slowing down daily operations.
-- Without clear visual grouping and status indicators, dense operational data can overwhelm front-desk staff during peak clinic hours.
-- Managing upcoming patients, missed queues, and post-consultation checkouts requires quick, single-screen visibility so patients are not kept waiting unnecessarily.`,
-      researchAndSolution: `- Analyzed typical front-desk and general clinic workflows to map the critical touchpoints from patient check-in to consultation and final billing.
-- Identified key operational metrics and real-time status states clinic staff need to monitor at a glance.
+      problem: `- Owners had to piece together daily performance from cashier devices, separate recaps, and manual calculations instead of one reliable view.
+- Revenue, transaction counts, voids and refunds, and average transaction value were not visible together, so daily business health was hard to judge at a glance.
+- Cashier availability, product counts, and payment method spread lived in different places, making quick operational checks slower than they needed to be.`,
+      researchAndSolution: `- Mapped the owner's daily routine: check today's numbers, compare against yesterday or last week, scan recent transactions, then act on cashier, stock, or payment issues.
+- Prioritized the four metrics that answer "how did the business do today?" into a KPI strip at the top, with positive and negative deltas shown in semantic colors.
 
-- Designed a centralized command dashboard anchored by top-level summary KPIs (Today's Patients, Queued Patients, Doctors on Duty, Today's Revenue) and a quick Check In Patient action.
-- Organized real-time modules for Doctors, Upcoming Queues, Missed Queues, and Checkout into scannable cards with color-coded status badges and direct action buttons.`,
+- Placed a seven-day sales chart with a dashed previous-week line next to compact operational cards for active cashiers, total products, top selling products, and payment method split.
+- Kept recent transactions in a status-tagged table (Paid / Void) with cashier, method, and amount columns, plus an all-outlets selector, date ranges, search, and export to support multi-outlet decisions.`,
       process: {
         ia: {
-          description: `Structured the platform around a clear left-sidebar navigation (Dashboard, Patients, Queues, Doctors, Billing, Reports, Settings, and Help Center) paired with global search for patients, IDs, or doctors.
+          description: `Structured the owner workspace around a left sidebar (Overview, Sales, Transactions, Product, Inventory, Customers, Reports, Settings) paired with a global header carrying the all-outlets selector, search, notifications, and profile menu.
 
-Arranged the main dashboard view into logical operational zones so clinic staff can monitor daily metrics at the top and manage doctor status, queues, and billing checkouts simultaneously below.`,
+Divided the main view into clear operational zones: filters and export on top, a four-card KPI strip, a wide sales chart with a compact right rail of status cards, and a recent transactions table at the bottom. The file also reserved parallel sections for Cashier Screens, States, and Handoff so owner and cashier surfaces stayed in sync.`,
           images: [],
         },
         designSystem: imageStep(
-          '/images/projects/novacare/design-process/design%20system.webp',
-          'Novacare design system',
-          1339,
-          890,
-          `Built a clean, scalable Figma design system centered on medical-grade blues, neutral light surfaces, high-contrast status pills, and crisp typography.
+          '/images/projects/daya%20pos/design-process/design-system.webp',
+          'Daya POS design system',
+          1920,
+          1034,
+          `Built a Figma design system driven by variables and collections: canvas, surface, border, text, brand, and semantic colors anchored by an indigo primary (#4F46E5).
 
-Standardized reusable dashboard widgets, data tables, action buttons, and queue cards to ensure visual consistency and fast recognition across high-density screens.`,
+Defined a type scale from display 32/48 down to label 14/16, plus reusable components such as button variants with hover states, Paid/Void badges, statistic blocks, and owner/cashier navigation icons. The page structure runs from 00 Covers and 01 Design System through Owner Screens, Cashier Screens, States, and 06 Handoff.`,
         ),
         loFi: imageStep(
-          '/images/projects/novacare/design-process/lofi.webp',
-          'Novacare low-fidelity wireframes',
+          '/images/projects/daya%20pos/design-process/lofi.webp',
+          'Daya POS low-fidelity wireframes',
           1440,
           1024,
-          `Created structured low-fidelity wireframes to validate grid proportions, card placement, and operational task flows before applying final styling.
+          `Mapped the dashboard structure in wireframes first to validate sidebar placement, header controls, the KPI strip, chart proportions, right-rail cards, and transaction table before applying visual styling.
 
-Tested early layouts for queue tables, doctor availability cards, and checkout summaries to ensure dense clinical data remained easy to scan.`,
+Blocking out the layout early made it easier to check that dense operational information still read clearly at a glance.`,
         ),
         hiFi: imageStep(
-          '/images/projects/novacare/design-process/hifi.webp',
-          'Novacare high-fidelity design',
+          '/images/projects/daya%20pos/design-process/hifi.webp',
+          'Daya POS high-fidelity owner dashboard',
           1440,
           1024,
-          `Crafted polished high-fidelity dashboard screens featuring clear typographic hierarchy, color-coded queue statuses (Confirmed, Unconfirmed), and direct inline controls (Start Consultation, Cancel, Confirm, Rejoin Queue, Paid).
+          `Crafted the polished Business Overview screen with four KPI cards (Gross Revenue Rp 42.850,00, Transactions 1.284, Average Transaction Rp 33.373,00, Voids & Refunds Rp 420.000,00), a seven-day sales area chart comparing this week with last week, and a right rail showing active cashiers, total products, top selling products, and payment methods (Cash 46%, QRIS 38%, Card 16%).
 
-Balanced clean whitespace with dense operational controls so front-desk staff can act on patient records quickly without visual fatigue.`,
+A recent transactions table with Paid and Void status badges closes the view, with an all-outlets selector, date ranges, search, and export in the header.`,
         ),
         prototyping: {
-          description: `Connected core clinic workflows in Figma into an interactive prototype covering patient check-in, queue status updates, doctor consultation actions, and billing checkouts.
+          description: `Connected owner and cashier screens into an interactive Figma prototype to walk through the daily flow from sales overview to transaction details and cashier actions.
 
-Enabled smooth end-to-end walkthroughs of front-desk operations to verify navigation speed and action clarity.`,
+Documented default and hover states, Paid/Void badges, and notification states, then organized the final screens on a dedicated handoff page for development.`,
           images: [],
         },
       },
-      learnings: `- Learned how to structure high-density operational data into clear, scannable visual hierarchies tailored for fast-paced clinic environments.
-- Strengthened practical skills in balancing comprehensive functional controls with clean UI components so staff can complete repetitive tasks with minimal friction.`,
+      learnings: `- Learned how to turn owner-level business metrics into a dashboard that supports quick daily decisions without overwhelming the reader.
+- Strengthened practical skills in building a variable-driven Figma design system with reusable components and states that serves two different user roles, owner and cashier, consistently.`,
     },
   },
   {
@@ -481,6 +482,80 @@ Enabled team walkthroughs and usability checks to refine flow clarity and intera
       },
       learnings: `- Learned how to collaborate effectively within a design team while aligning user needs with competition constraints and tight submission timelines.
 - Strengthened practical skills in turning student performance metrics and teacher-parent messaging into intuitive, consistent mobile interfaces.`,
+    },
+  },
+  {
+    slug: 'novacare',
+    title: 'Novacare',
+    summary: 'A clinic management dashboard that brings scheduling and patient information into one view.',
+    showcase: {
+      src: '/images/projects/novacare/showcase.webp',
+      alt: 'Showcase image for the Novacare project',
+      width: 1792,
+      height: 1008,
+    },
+    categories: ['Dashboard', 'Health'],
+    detail: {
+      description: `Novacare is a clinic management platform designed to simplify daily healthcare operations for general practitioner clinics.
+
+This project focused on designing a centralized, all-in-one dashboard interface to streamline patient queue monitoring, real-time doctor availability, and billing checkouts for clinic administrators and medical personnel.`,
+      timeline: '2026',
+      role: 'UI/UX Designer',
+      overview: `UI/UX Designer (information architecture, user flows, design system, low-fidelity wireframes, high-fidelity UI components, and interactive prototyping in Figma).
+
+End-to-end clinic operations dashboard covering patient check-ins, active and upcoming queues, missed queue handling, doctor consultation tracking, and billing checkouts.`,
+      tools: ['Figma'],
+      problem: `- Clinic administrators often juggle separate screens or manual records to track patient arrivals, doctor schedules, and payment checkouts, slowing down daily operations.
+- Without clear visual grouping and status indicators, dense operational data can overwhelm front-desk staff during peak clinic hours.
+- Managing upcoming patients, missed queues, and post-consultation checkouts requires quick, single-screen visibility so patients are not kept waiting unnecessarily.`,
+      researchAndSolution: `- Analyzed typical front-desk and general clinic workflows to map the critical touchpoints from patient check-in to consultation and final billing.
+- Identified key operational metrics and real-time status states clinic staff need to monitor at a glance.
+
+- Designed a centralized command dashboard anchored by top-level summary KPIs (Today's Patients, Queued Patients, Doctors on Duty, Today's Revenue) and a quick Check In Patient action.
+- Organized real-time modules for Doctors, Upcoming Queues, Missed Queues, and Checkout into scannable cards with color-coded status badges and direct action buttons.`,
+      process: {
+        ia: {
+          description: `Structured the platform around a clear left-sidebar navigation (Dashboard, Patients, Queues, Doctors, Billing, Reports, Settings, and Help Center) paired with global search for patients, IDs, or doctors.
+
+Arranged the main dashboard view into logical operational zones so clinic staff can monitor daily metrics at the top and manage doctor status, queues, and billing checkouts simultaneously below.`,
+          images: [],
+        },
+        designSystem: imageStep(
+          '/images/projects/novacare/design-process/design%20system.webp',
+          'Novacare design system',
+          1339,
+          890,
+          `Built a clean, scalable Figma design system centered on medical-grade blues, neutral light surfaces, high-contrast status pills, and crisp typography.
+
+Standardized reusable dashboard widgets, data tables, action buttons, and queue cards to ensure visual consistency and fast recognition across high-density screens.`,
+        ),
+        loFi: imageStep(
+          '/images/projects/novacare/design-process/lofi.webp',
+          'Novacare low-fidelity wireframes',
+          1440,
+          1024,
+          `Created structured low-fidelity wireframes to validate grid proportions, card placement, and operational task flows before applying final styling.
+
+Tested early layouts for queue tables, doctor availability cards, and checkout summaries to ensure dense clinical data remained easy to scan.`,
+        ),
+        hiFi: imageStep(
+          '/images/projects/novacare/design-process/hifi.webp',
+          'Novacare high-fidelity design',
+          1440,
+          1024,
+          `Crafted polished high-fidelity dashboard screens featuring clear typographic hierarchy, color-coded queue statuses (Confirmed, Unconfirmed), and direct inline controls (Start Consultation, Cancel, Confirm, Rejoin Queue, Paid).
+
+Balanced clean whitespace with dense operational controls so front-desk staff can act on patient records quickly without visual fatigue.`,
+        ),
+        prototyping: {
+          description: `Connected core clinic workflows in Figma into an interactive prototype covering patient check-in, queue status updates, doctor consultation actions, and billing checkouts.
+
+Enabled smooth end-to-end walkthroughs of front-desk operations to verify navigation speed and action clarity.`,
+          images: [],
+        },
+      },
+      learnings: `- Learned how to structure high-density operational data into clear, scannable visual hierarchies tailored for fast-paced clinic environments.
+- Strengthened practical skills in balancing comprehensive functional controls with clean UI components so staff can complete repetitive tasks with minimal friction.`,
     },
   },
   {

@@ -21,6 +21,7 @@ Tiap folder project berisi satu showcase, dan gambar design process masuk ke sub
 
 Nama file yang terpasang saat ini:
 
+- **Daya POS** — `showcase.webp` (dari mockup laptop); `design-process/{design-system,lofi,hifi}.webp` (step IA dan prototyping teks saja). File sumber PNG masih disimpan di folder yang sama.
 - **KOLABORASI** — `showcase.webp`; `design-process/{design-system,lofi,hifi%20new,prototyping}.webp` (step IA teks saja)
 - **Air Bersih Untuk Semua** — `showcase.webp` saja; tanpa gambar `design-process/`, sehingga bagian Design process tidak ditampilkan di halaman case study
 - **Sirata** — `showcase.webp` saja; tanpa gambar `design-process/`, sehingga bagian Design process tidak ditampilkan di halaman case study
@@ -29,7 +30,7 @@ Nama file yang terpasang saat ini:
 - **Novacare** — `showcase.webp`; `design-process/{design%20system,lofi,hifi}.webp`
 - **Pantausiswa** — `showcase.webp`; `design-process/{userflow,design%20system,lofi,hifi,prototyping}.webp`
 
-`<slug>` salah satu dari: `kolaborasi`, `joynest`, `perhutani`, `novacare`, `pantausiswa`, `air-bersih-untuk-semua`, `sirata`.
+`<slug>` salah satu dari: `daya-pos`, `kolaborasi`, `joynest`, `perhutani`, `novacare`, `pantausiswa`, `air-bersih-untuk-semua`, `sirata`.
 
 ## Menambah / mengganti gambar
 
