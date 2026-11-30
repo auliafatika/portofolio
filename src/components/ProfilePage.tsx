@@ -39,8 +39,8 @@ export default function ProfilePage() {
               ))}
             </div>
             <a
-              href="/CV-AULIA-FATIKA-RAHMADANI-2026.pdf"
-              download="CV-AULIA-FATIKA-RAHMADANI-2026.pdf"
+              href="/2026-cv-aulia-fatika-rahmadani.pdf"
+              download="2026-cv-aulia-fatika-rahmadani.pdf"
               className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-pill bg-secondary px-5 font-mono text-label-md font-semibold text-canvas transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             >
               Download CV
