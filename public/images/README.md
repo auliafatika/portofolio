@@ -1,6 +1,6 @@
 # Image assets
 
-Semua gambar konten sudah dikonversi ke **WebP** dan dikompresi ke **< 100 KB per file** (total ~2,3 MB, turun ~94% dari sumber ~35 MB). Aplikasi memuat path ini dari `src/data/portfolio.ts`; sebelum file ada, tampilannya memakai placeholder bertanda `TODO`. Pengecualian: `og-preview-home.png` di root adalah kartu preview media sosial (lihat catatan).
+Semua gambar konten sudah dikonversi ke **WebP** dan dikompresi ke **< 100 KB per file** (total ~2,3 MB, turun ~94% dari sumber ~35 MB). Aplikasi memuat path ini dari `src/data/portfolio.ts`; sebelum file ada, tampilannya memakai placeholder bertanda `TODO`. Pengecualian: `og-preview-card.png` di root adalah kartu preview media sosial (lihat catatan).
 
 Ukuran gambar sudah diskalakan ke sekitar 2× lebar tampilan di website (retina), jadi tetap tajam saat ditampilkan. Kualitas WebP berkisar q70–q88, disesuaikan per gambar agar tetap di bawah 100 KB.
 
@@ -39,7 +39,7 @@ Nama file yang terpasang saat ini:
 
 ## Catatan
 
-- `og-preview-home.png` (1200 × 630, ~132 KB) dipakai sebagai `og:image` dan `twitter:image` di `index.html`. Isinya screenshot homepage (hero lengkap dengan desain card dan statistik) yang diskalakan utuh ke tinggi 630 px lalu diberi padding warna canvas di kiri-kanan, sehingga tidak ada konten terpotong dan rasionya tepat 1.91:1 untuk preview WhatsApp, LinkedIn, Facebook, dan X. URL gambar dan `canonical` memakai `https://www.auliafatika.site/`.
+- `og-preview-card.png` (1200 × 630, ~182 KB) dipakai sebagai `og:image` dan `twitter:image` di `index.html`. Kartu ini dirender khusus dari HTML dengan Inter (bukan sekadar screenshot yang diperkecil), lalu di-render 2× dan diturunkan ke 1200 × 630 supaya teks tetap tajam saat LinkedIn/WhatsApp mengompres preview. Rasio 1.91:1 dan teks besar menjaga keterbacaan di thumbnail kecil. URL gambar dan `canonical` memakai `https://www.auliafatika.site/`.
 - Setelah menaruh file, refresh browser. Kalau browser menyimpan respons 404 lama, hard-refresh (Ctrl+F5).
 - Teks alt sudah diatur di `src/data/portfolio.ts`; deskripsikan isi gambar dengan singkat.
 - Jangan pakai gambar berhak cipta tanpa izin.
