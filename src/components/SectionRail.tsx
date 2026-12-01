@@ -34,12 +34,12 @@ export default function SectionRail() {
       if (!panelRef.current) return
       gsap.fromTo(
         panelRef.current,
-        { yPercent: -100, transformOrigin: '50% 0%' },
+        { yPercent: 100, transformOrigin: '50% 100%' },
         { yPercent: 0, duration: 0.5, ease: 'power3.out' },
       )
       gsap.fromTo(
         '[data-menu-item]',
-        { autoAlpha: 0, y: -12 },
+        { autoAlpha: 0, y: 16 },
         { autoAlpha: 1, y: 0, duration: 0.4, stagger: 0.06, ease: 'power2.out' },
       )
     })
