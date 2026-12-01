@@ -19,7 +19,7 @@ export default function ProjectGrid() {
           </h2>
           <Link
             href="/projects"
-            className="group inline-flex items-center gap-2 font-mono text-label-md text-primary transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="group inline-flex items-center gap-2 font-body text-label-md text-primary transition-opacity hover:opacity-70 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
           >
             see all selected work
             <ArrowRightIcon className="size-4 transition-transform group-hover:translate-x-1" />

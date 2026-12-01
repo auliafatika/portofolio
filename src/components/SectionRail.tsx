@@ -67,7 +67,7 @@ export default function SectionRail() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="font-mono text-label-md text-ink-muted transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                className="font-body text-label-md text-ink-muted transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
                 {item.label}
               </Link>

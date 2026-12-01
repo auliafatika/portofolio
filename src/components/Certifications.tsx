@@ -15,7 +15,7 @@ export default function Certifications() {
               Certifications
             </h2>
           </div>
-          <span className="font-mono text-label-md tabular-nums text-ink-muted">{certifications.length} records</span>
+          <span className="font-body text-label-md tabular-nums text-ink-muted">{certifications.length} records</span>
         </div>
 
         <ol className="mt-12 divide-y divide-line border-y border-line">
@@ -29,15 +29,15 @@ export default function Certifications() {
                 <p className="font-display text-2xl font-medium leading-none tabular-nums text-secondary">
                   {String(index + 1).padStart(2, '0')}.
                 </p>
-                <p className="mt-8 font-mono text-label-md font-semibold text-ink-muted">Issued by</p>
-                <p className="mt-2 font-mono text-label-md leading-relaxed text-ink">{item.issuer}</p>
+                <p className="mt-8 font-body text-label-md font-semibold text-ink-muted">Issued by</p>
+                <p className="mt-2 font-body text-label-md leading-relaxed text-ink">{item.issuer}</p>
               </div>
 
               <div className="min-w-0">
                 <h3 className="font-display text-xl font-medium leading-snug text-secondary sm:text-2xl">
                   {item.title}
                 </h3>
-                <p className="mt-3 max-w-xl font-mono text-label-md leading-relaxed text-ink-muted">
+                <p className="mt-3 max-w-xl font-body text-label-md leading-relaxed text-ink-muted">
                   {item.period}
                   {item.score ? `, ${item.score}.` : '.'}
                 </p>
@@ -49,7 +49,7 @@ export default function Certifications() {
                     href={item.documentUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-secondary px-5 font-mono text-label-md font-semibold text-canvas transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-secondary px-5 font-body text-label-md font-semibold text-canvas transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                   >
                     {item.documentLabel}
                     <ArrowRightIcon />
@@ -57,7 +57,7 @@ export default function Certifications() {
                 ) : (
                   <span
                     title="Certificate link not available yet"
-                    className="inline-flex min-h-11 cursor-not-allowed items-center gap-2 rounded-pill bg-surface/10 px-5 font-mono text-label-md font-semibold text-ink-muted"
+                    className="inline-flex min-h-11 cursor-not-allowed items-center gap-2 rounded-pill bg-surface/10 px-5 font-body text-label-md font-semibold text-ink-muted"
                   >
                     {item.documentLabel}
                     <ArrowRightIcon />

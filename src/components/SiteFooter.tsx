@@ -17,7 +17,7 @@ const sectionLinkClass =
   'group flex items-center justify-between gap-4 border-t border-canvas/15 py-4 font-display text-xl font-medium tracking-tight text-canvas transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-secondary sm:text-2xl'
 
 const utilityLinkClass =
-  'font-mono text-label-md text-canvas/50 transition-colors hover:text-canvas focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-secondary'
+  'font-body text-label-md text-canvas/50 transition-colors hover:text-canvas focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-secondary'
 
 export default function SiteFooter() {
   const { contact } = profile
@@ -30,7 +30,7 @@ export default function SiteFooter() {
             <p className="font-display text-5xl font-medium leading-none tracking-tight sm:text-6xl lg:text-display-lg">
               Let&apos;s Work?
             </p>
-            <p className="mt-5 font-mono text-label-md leading-relaxed text-canvas/60">
+            <p className="mt-5 font-body text-label-md leading-relaxed text-canvas/60">
               Aulia Fatika Rahmadani — UI/UX Designer — Indonesia
             </p>
 
@@ -103,7 +103,7 @@ export default function SiteFooter() {
             Back to top
             <ArrowUpRightIcon className="size-4 -rotate-45" />
           </button>
-          <p className="font-mono text-label-md text-canvas/50">© 2026 Aulia Fatika Rahmadani</p>
+          <p className="font-body text-label-md text-canvas/50">© 2026 Aulia Fatika Rahmadani</p>
         </div>
       </div>
     </footer>

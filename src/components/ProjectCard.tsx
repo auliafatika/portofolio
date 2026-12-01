@@ -19,7 +19,7 @@ export default function ProjectCard({ project }: { project: Project }) {
       <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
         <ul className="flex flex-wrap gap-2" aria-label="Project categories">
           {project.categories.map((category) => (
-            <li key={category} className="rounded-pill bg-surface/10 px-3 py-1 font-mono text-label-md text-ink">
+            <li key={category} className="rounded-pill bg-surface/10 px-3 py-1 font-body text-label-md text-ink">
               {category}
             </li>
           ))}

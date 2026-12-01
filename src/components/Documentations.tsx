@@ -15,7 +15,7 @@ export default function Documentations() {
               Documentations
             </h2>
           </div>
-          <span className="font-mono text-label-md tabular-nums text-ink-muted">{documentations.length} records</span>
+          <span className="font-body text-label-md tabular-nums text-ink-muted">{documentations.length} records</span>
         </div>
 
         <p data-reveal className="mt-6 max-w-2xl text-body-md text-ink">

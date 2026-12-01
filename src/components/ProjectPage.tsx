@@ -22,19 +22,19 @@ export default function ProjectPage({ project }: { project: Project }) {
         <Link
           data-enter
           href="/#proyek"
-          className="inline-flex min-h-11 items-center gap-2 rounded-pill px-3 font-mono text-label-md text-ink-muted transition-colors hover:bg-surface/10 hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          className="inline-flex min-h-11 items-center gap-2 rounded-pill px-3 font-body text-label-md text-ink-muted transition-colors hover:bg-surface/10 hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           <ArrowLeftIcon />
           Back to work
         </Link>
 
-        <p data-enter className="mt-10 font-mono text-label-md text-ink-muted">Case study</p>
+        <p data-enter className="mt-10 font-body text-label-md text-ink-muted">Case study</p>
         <h1 data-enter className="mt-2 font-display text-4xl font-medium tracking-tight text-secondary sm:text-5xl">
           {project.title}
         </h1>
         <ul data-enter className="mt-4 flex flex-wrap gap-2" aria-label="Project categories">
           {project.categories.map((category) => (
-            <li key={category} className="rounded-pill bg-surface/10 px-3 py-1 font-mono text-label-md text-ink">
+            <li key={category} className="rounded-pill bg-surface/10 px-3 py-1 font-body text-label-md text-ink">
               {category}
             </li>
           ))}
@@ -51,15 +51,15 @@ export default function ProjectPage({ project }: { project: Project }) {
 
         <dl data-reveal className="mt-12 grid gap-6 sm:grid-cols-3">
           <div>
-            <dt className="font-mono text-label-md text-ink-muted">Timeline</dt>
+            <dt className="font-body text-label-md text-ink-muted">Timeline</dt>
             <dd className="mt-2 text-body-md tabular-nums text-ink">{project.detail.timeline}</dd>
           </div>
           <div>
-            <dt className="font-mono text-label-md text-ink-muted">Role</dt>
+            <dt className="font-body text-label-md text-ink-muted">Role</dt>
             <dd className="mt-2 text-body-md text-ink">{project.detail.role}</dd>
           </div>
           <div>
-            <dt className="font-mono text-label-md text-ink-muted">Tools</dt>
+            <dt className="font-body text-label-md text-ink-muted">Tools</dt>
             <dd className="mt-2 text-body-md text-ink">{project.detail.tools.join(', ')}</dd>
           </div>
         </dl>
@@ -117,7 +117,7 @@ export default function ProjectPage({ project }: { project: Project }) {
                   const label = step.label ?? defaultLabel
                   return (
                     <li key={label} className="rounded-card bg-surface/[0.03] p-card">
-                      <p className="font-mono text-label-md tabular-nums text-primary">
+                      <p className="font-body text-label-md tabular-nums text-primary">
                         {String(index + 1).padStart(2, '0')} / {label}
                       </p>
                       <div className="mt-6 grid gap-10">

@@ -19,12 +19,12 @@ typography:
     lineHeight: "1.04"
     letterSpacing: "0"
   body-md:
-    fontFamily: "JetBrains Mono"
+    fontFamily: "Inter"
     fontSize: "16px"
     fontWeight: 400
     lineHeight: "1.6"
   label-md:
-    fontFamily: "JetBrains Mono"
+    fontFamily: "Inter"
     fontSize: "12px"
     fontWeight: 600
     lineHeight: "1.2"
@@ -58,7 +58,7 @@ Key visible headings include: Synapse; Mapping the Mind.
 ## Colors
 Anchor the palette in primary #0A1FDB, secondary #111111, accent #0A1FDB, background #F4F4F0, surface #555555, text-primary #111827. Keep background, surface, text, and border roles distinct so generated layouts retain the same contrast pattern as the source.
 ## Typography
-Use Inter for display moments and JetBrains Mono for body copy unless the HTML clearly demands a compatible fallback. Labels and technical metadata should use JetBrains Mono or an equivalent mono face.
+Use Inter for display, body copy, labels, and technical metadata.
 ## Layout
 Keep spacing deliberate and stable. Favor the same grid direction, max-width behavior, card density, and responsive stacking seen in the HTML. Do not replace distinctive source structures with generic SaaS sections.
 ## Components

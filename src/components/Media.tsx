@@ -16,7 +16,7 @@ export default function Media({ asset, className = '', placeholderLabel, eager =
       <div
         role="img"
         aria-label={asset.alt}
-        className={`flex min-w-0 items-center justify-center bg-surface/10 p-card text-center font-mono text-label-md text-ink-muted ${className}`}
+        className={`flex min-w-0 items-center justify-center bg-surface/10 p-card text-center font-body text-label-md text-ink-muted ${className}`}
       >
         <span>{placeholderLabel}</span>
       </div>

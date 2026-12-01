@@ -18,7 +18,7 @@ export default function ProjectsPage() {
         <Link
           data-enter
           href="/"
-          className="inline-flex min-h-11 items-center gap-2 rounded-pill px-3 font-mono text-label-md text-ink-muted transition-colors hover:bg-surface/10 hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          className="inline-flex min-h-11 items-center gap-2 rounded-pill px-3 font-body text-label-md text-ink-muted transition-colors hover:bg-surface/10 hover:text-primary focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           <ArrowLeftIcon />
           Back to home
@@ -26,7 +26,7 @@ export default function ProjectsPage() {
 
         <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:items-end lg:gap-16">
           <div>
-            <p data-enter className="font-mono text-label-md font-semibold tracking-[0.12em] text-primary">
+            <p data-enter className="font-body text-label-md font-semibold tracking-[0.12em] text-primary">
               SELECTED WORK / INDEX
             </p>
             <h1
@@ -54,7 +54,7 @@ export default function ProjectsPage() {
                 type="button"
                 aria-pressed={active === category}
                 onClick={() => setActive(category)}
-                className={`relative pb-4 font-mono text-label-md font-semibold tracking-[0.12em] transition-colors focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-canvas ${
+                className={`relative pb-4 font-body text-label-md font-semibold tracking-[0.12em] transition-colors focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-canvas ${
                   active === category ? 'text-secondary' : 'text-ink-muted hover:text-primary'
                 }`}
               >
@@ -63,7 +63,7 @@ export default function ProjectsPage() {
               </button>
             ))}
           </div>
-          <p className="pb-4 font-mono text-label-md tabular-nums text-ink-muted">
+          <p className="pb-4 font-body text-label-md tabular-nums text-ink-muted">
             {String(visible.length).padStart(2, '0')} / {String(projects.length).padStart(2, '0')} projects
           </p>
         </div>
@@ -92,7 +92,7 @@ export default function ProjectsPage() {
                 {project.categories.map((category) => (
                   <li
                     key={category}
-                    className="rounded-pill border border-line/40 px-3 py-1 font-mono text-label-md text-ink-muted"
+                    className="rounded-pill border border-line/40 px-3 py-1 font-body text-label-md text-ink-muted"
                   >
                     {category}
                   </li>

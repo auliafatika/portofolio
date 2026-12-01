@@ -38,7 +38,7 @@ export default function Hero() {
             >
               {profile.name}
             </h1>
-            <p data-enter className="mt-4 font-mono text-label-md font-semibold tracking-[0.12em] text-primary">
+            <p data-enter className="mt-4 font-body text-label-md font-semibold tracking-[0.12em] text-primary">
               {profile.heroRole}
             </p>
             <p data-enter className="mt-8 max-w-xl font-display text-2xl font-medium leading-tight text-ink sm:text-3xl">
@@ -59,7 +59,7 @@ export default function Hero() {
             ['5+', 'case studies'],
           ].map(([value, label]) => (
             <div key={label} className="min-w-0">
-              <dt className="font-mono text-label-md text-ink-muted">{label}</dt>
+              <dt className="font-body text-label-md text-ink-muted">{label}</dt>
               <dd className="mt-2 font-display text-2xl font-medium tabular-nums text-secondary">{value}</dd>
             </div>
           ))}

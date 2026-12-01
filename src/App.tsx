@@ -22,7 +22,7 @@ function NotFound() {
         <p className="mt-4 text-body-md text-ink-muted">This case study does not exist.</p>
         <Link
           href="/"
-          className="mt-8 inline-flex min-h-11 items-center rounded-pill bg-primary px-6 font-mono text-label-md font-semibold text-canvas focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          className="mt-8 inline-flex min-h-11 items-center rounded-pill bg-primary px-6 font-body text-label-md font-semibold text-canvas focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           Back to home
         </Link>
